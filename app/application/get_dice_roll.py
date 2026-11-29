@@ -2,4 +2,4 @@ import secrets
 
 
 def get_dice_roll() -> int:
-    return secrets.randbelow(6) + 2
+    return secrets.randbelow(6) + 10
