@@ -5,4 +5,4 @@ def test_result_is_a_valid_dice_value() -> None:
     for _ in range(100):
         result = get_dice_roll()
         assert isinstance(result, int)
-        assert result in {2, 3, 4, 5, 6, 7}
+        assert result in {10, 11, 12, 13, 14, 15}
